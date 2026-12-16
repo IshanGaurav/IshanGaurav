@@ -1,189 +1,87 @@
-<!--Banner-->
-![ishan banner image](./banner.png)
+<!-- Animated developer profile — local SVG assets -->
+![Ishan Gaurav — Software Development and Applied AI](./assets/hero.svg?v=1)
 
-<!--Header Name-->
-# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ɪ'ᴍ Ishan Gaurav! 
+![About me: full-stack engineering, applied AI and problem solving](./assets/about-life.svg?v=1)
 
-<!--Start Intro-->               
-I am a **Full Stack Developer** Studying ECE in BIT Mesra , Passionate about building Robust and Scalable Web-Application . I love the challenge of turning complex problems into beautiful, simple solutions.
+ECE undergraduate at BIT Mesra, interested in building scalable software and practical AI-powered applications. Currently exploring backend communication, microservices, LLM applications, and agent engineering while strengthening my DSA and system design fundamentals.
 
+![Technology stack](./assets/stack.svg?v=1)
 
-## 🔭 I’m Currently Working On
+<details>
+<summary>Technology stack — text reference</summary>
 
-* Build [Car-Rental](https://github.com/IshanGaurav/Car-Rental), A Web-Based Platform where you can for vehicle discovery, booking, and rental management.
-* Build [Bill-Buddies](https://github.com/IshanGaurav/BillBuddies) , Developed a scalable full-stack web application supporting group and individual expense management.
-* Build [Image-Resolution-Enhancer](https://github.com/IshanGaurav/image-resolution), A platform to study and implement image resolution enhancement techniques to improve low-quality surveillance images using software-only solutions, reducing the need for costly hardware upgrades.
-* Learning advance backend communications using microservices.
-* Learning DSA and Increasing my Problem Solving Skills.
+- **Languages:** C++, Java, Python, JavaScript, TypeScript, SQL
+- **Frontend:** HTML5, CSS3, React, Next.js, Tailwind CSS, React Native
+- **Backend & data:** Node.js, Express, MongoDB, PostgreSQL, Redis
+- **Tools & applied AI:** Git, GitHub, Docker, Postman, Figma, Amazon Bedrock
+- **Currently learning:** LLMs, RAG, MCP, agent engineering, microservices and distributed systems
 
-## 💻 My Tech Stack
-* **Languages:** JavaScript (ES6+), Python, HTML5, CSS3 , JAVA, C++
-* **Frameworks:** React, Node.js, Express, Next.JS
-* **Databases:** MongoDB, PostgreSQL
-* **Tools:** Git, Docker, GitHub , Postman , Redis
+</details>
 
-Here are a few technologies and concepts I've been working with:
+## Featured projects
 
-## 💻 My Tech Stack
+| Project | What it does |
+| --- | --- |
+| [ReLife](https://github.com/IshanGaurav/ReLife) | AI-assisted circular marketplace for returned products, using product assessment and resale recommendations. |
+| [BillBuddies](https://github.com/IshanGaurav/BillBuddies) | Full-stack group and individual expense management and settlement. |
+| [MediSaathi](https://github.com/IshanGaurav/medisaathi) | Team project: medicine management and patient-care companion. |
+| [Car-Rental](https://github.com/IshanGaurav/Car-Rental) | Vehicle discovery, booking and rental management. |
+| [Image Resolution Enhancer](https://github.com/IshanGaurav/Image-resolution) | Software-based image enhancement for low-resolution surveillance images. |
+| [Event Ticket Booking System](https://github.com/IshanGaurav/event-ticket-booking-system) | Event ticket booking project. |
+| [CommerceCraft](https://github.com/IshanGaurav/CommerceCraft) | Commerce application project. |
 
-Here are a few technologies and concepts I've been working with:
+## Developer journey
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" />
-        </a>
-        <br>HTML5
-      </td>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" />
-        </a>
-        <br>CSS3
-      </td>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" />
-        </a>
-        <br>JavaScript
-      </td>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" />
-        </a>
-        <br>TypeScript
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" />
-        </a>
-        <br>React
-      </td>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="48" height="48" />
-        </a>
-        <br>Next.js
-      </td>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" />
-        </a>
-        <br>Tailwind CSS
-      </td>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="48" height="48" />
-        </a>
-        <br>Figma
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" height="48" />
-        </a>
-        <br>Java
-      </td>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48" height="48" />
-        </a>
-        <br>Docker
-      </td>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="48" height="48" />
-        </a>
-        <br>MongoDB
-      </td>
-      <td align="center" width="96">
-        <a href="#-my-tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="48" height="48" />
-        </a>
-        <br>Redis
-      </td>
-    </tr>
-  </table>
-</div>
+| Area | Repositories |
+| --- | --- |
+| Competitive programming | [CP 31 Sheet](https://github.com/IshanGaurav/CP-31-Sheet) · [DSA Questions](https://github.com/IshanGaurav/DSA-Questions) |
+| SQL | [LeetCode SQL 50](https://github.com/IshanGaurav/LeetCode-SQL-50) |
+| Low-level design | [LLD](https://github.com/IshanGaurav/LLD) |
+| High-level design | [High-Level-Design](https://github.com/IshanGaurav/High-Level-Design) · [System Design Notes](https://github.com/IshanGaurav/system-design-notes) |
 
+<details>
+<summary>More repositories, references and earlier work</summary>
 
-<!--Github stats Table--> 
-<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
+| Category | Repositories |
+| --- | --- |
+| Related projects | [Amazon_ReLife](https://github.com/IshanGaurav/Amazon_ReLife) · [Amazon_Team_Alpha](https://github.com/IshanGaurav/Amazon_Team_Alpha) · [CommerceCraft_old](https://github.com/IshanGaurav/CommerceCraft_old) |
+| LLD courses and references | [Low-Level-Design-Course](https://github.com/IshanGaurav/Low-Level-Design-Course) · [CWA-LowLevelDesignCode](https://github.com/IshanGaurav/CWA-LowLevelDesignCode) · [awesome-low-level-design](https://github.com/IshanGaurav/awesome-low-level-design) |
+| Templates and demos | [Templates](https://github.com/IshanGaurav/Templates) · [demo](https://github.com/IshanGaurav/demo) · [AmazonDemo](https://github.com/IshanGaurav/AmazonDemo) |
+| Profile source | [IshanGaurav](https://github.com/IshanGaurav/IshanGaurav) |
 
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/IshanGaurav">
-          <img align="center" src="https://github-readme-stats.vercel.app/api?username=IshanGaurav&count_private=true&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/IshanGaurav">
-          <img align="center" src="https://streak-stats.demolab.com?user=IshanGaurav&theme=nightowl&background=0,000000,441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff" alt="Streak Stats" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
-      <p align="center">
-        <a href="https://github.com/IshanGaurav/BillBuddies">
-          <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=IshanGaurav&repo=BillBuddies&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Awesome-Dev-Portfolios" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Top Languages</strong></h3>
-      <p align="center">
-        <a href="https://github.com/IshanGaurav">
-          <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshanGaurav&layout=compact&theme=radical" alt="Top Languages" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-<br />
+</details>
 
-<!--Contribution Graph-->
-<h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
-<div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=IshanGaurav&bg_color=220a28&&color=ffffff&line=c56a90&point=ffeb95&area=false&hide_border=false" border-radius="15">
-</div>
+[Explore all public repositories →](https://github.com/IshanGaurav?tab=repositories)
 
+![Developer ID — Ishan Gaurav, BIT Mesra](./assets/id-dashboard.svg?v=1)
 
+## GitHub activity & statistics
 
-<!--Contact Section-->
+<!-- Dynamic cards use external public providers, independent of the local SVG artwork. -->
+<p align="center">
+  <a href="https://github.com/IshanGaurav"><img width="76%" src="https://github-readme-stats.vercel.app/api?username=IshanGaurav&amp;count_private=true&amp;show_icons=true&amp;theme=nightowl&amp;bg_color=0b0a17&amp;title_color=2bd9ff&amp;text_color=f4f5fa&amp;icon_color=ff4f8b&amp;border_color=292744&amp;rank_icon=github&amp;hide=prs,issues,contribs&amp;show=reviews,prs_merged,prs_merged_percentage" alt="GitHub statistics: commits, stars and other available activity" /></a>
+</p>
 
-<h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝 </h2>
-<div align="center">
-  
-<a href="mailto:ishangaurav278@gmail.com" target="_blank">
-<img src="./gmail.png" width=50 height=50 alt="ishangaurav278@gmail.com" style="margin-bottom: 5px;" />
-</a>
+<p align="center">
+  <a href="https://github.com/IshanGaurav"><img width="76%" src="https://streak-stats.demolab.com?user=IshanGaurav&amp;theme=nightowl&amp;background=0b0a17&amp;border=292744&amp;fire=ff4f8b&amp;ring=2bd9ff&amp;sideNums=f4f5fa&amp;sideLabels=f4f5fa&amp;dates=a9a8c0&amp;currStreakNum=f4f5fa&amp;currStreakLabel=2bd9ff" alt="GitHub contribution streak" /></a>
+</p>
 
-<a href="https://www.instagram.com/ishangaurav07/" target="_blank">
-<img src="./instagram.png" width=50 height=50 alt="ishangaurav07" style="margin-bottom: 5px;" />
-</a>
+<p align="center">
+  <a href="https://github.com/IshanGaurav"><img width="76%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshanGaurav&amp;layout=compact&amp;theme=nightowl&amp;bg_color=0b0a17&amp;title_color=2bd9ff&amp;text_color=f4f5fa&amp;border_color=292744" alt="Top repository languages" /></a>
+</p>
 
-<a href="https://www.github.com/IshanGaurav/" target="_blank">
-<img src="./github.png" width=50 height=50 alt="IshanGaurav" style="margin-bottom: 5px;" />
-</a>
+<p align="center">
+  <a href="https://github.com/IshanGaurav/BillBuddies"><img width="76%" src="https://github-readme-stats.vercel.app/api/pin/?username=IshanGaurav&amp;repo=BillBuddies&amp;theme=nightowl&amp;show_owner=true&amp;bg_color=0b0a17&amp;title_color=2bd9ff&amp;text_color=f4f5fa&amp;icon_color=ff4f8b&amp;border_color=292744" alt="BillBuddies repository card" /></a>
+</p>
 
-<a href="https://www.linkedin.com/in/ishan-gaurav-a108661a7/" target="_blank">
-<img src="./linkedin.png" width=50 height=50 alt="ishan-gaurav-a108661a7" style="margin-bottom: 5px;" />
-</a>
+### Contribution graph
 
-</a>
-</div>
-<br/>
+[![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=IshanGaurav&bg_color=0b0a17&color=f4f5fa&line=2bd9ff&point=ff4f8b&area=true&area_color=2bd9ff&hide_border=false&border_color=292744)](https://github.com/IshanGaurav)
+
+[View my live contribution calendar and repository activity on GitHub](https://github.com/IshanGaurav)
+
+<sub>Statistics and graphs are generated by external services and may be cached or temporarily unavailable. Language percentages reflect repository code, not proficiency.</sub>
+
+![Connect with me](./assets/connect.svg?v=1)
+
+[GitHub](https://github.com/IshanGaurav) · [LinkedIn](https://www.linkedin.com/in/ishan-gaurav-a108661a7/) · [Email](mailto:ishangaurav278@gmail.com) · [Instagram](https://www.instagram.com/ishangaurav07/)
