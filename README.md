@@ -1,11 +1,15 @@
-<!-- Animated developer profile — local SVG assets -->
-![Ishan Gaurav — Software Development and Applied AI](./assets/hero.svg?v=1)
 
-![About me: full-stack engineering, applied AI and problem solving](./assets/about-life.svg?v=1)
+<!-- Animated Developer Profile — Ishan Gaurav -->
+
+![Ishan Gaurav — Software Development and Applied AI](./hero.svg?v=1)
+
+![About me: full-stack engineering, applied AI and problem solving](./about-life.svg?v=1)
 
 ECE undergraduate at BIT Mesra, interested in building scalable software and practical AI-powered applications. Currently exploring backend communication, microservices, LLM applications, and agent engineering while strengthening my DSA and system design fundamentals.
 
-![Technology stack](./assets/stack.svg?v=1)
+<!-- Technology Stack -->
+
+![Technology stack](./stack.svg?v=1)
 
 <details>
 <summary>Technology stack — text reference</summary>
@@ -18,6 +22,8 @@ ECE undergraduate at BIT Mesra, interested in building scalable software and pra
 
 </details>
 
+<!-- Featured Projects -->
+
 ## Featured projects
 
 | Project | What it does |
@@ -29,6 +35,8 @@ ECE undergraduate at BIT Mesra, interested in building scalable software and pra
 | [Image Resolution Enhancer](https://github.com/IshanGaurav/Image-resolution) | Software-based image enhancement for low-resolution surveillance images. |
 | [Event Ticket Booking System](https://github.com/IshanGaurav/event-ticket-booking-system) | Event ticket booking project. |
 | [CommerceCraft](https://github.com/IshanGaurav/CommerceCraft) | Commerce application project. |
+
+<!-- Developer Journey -->
 
 ## Developer journey
 
@@ -53,26 +61,47 @@ ECE undergraduate at BIT Mesra, interested in building scalable software and pra
 
 [Explore all public repositories →](https://github.com/IshanGaurav?tab=repositories)
 
-![Developer ID — Ishan Gaurav, BIT Mesra](./assets/id-dashboard.svg?v=1)
+<!-- Animated Developer Identity Card -->
+
+![Developer ID — Ishan Gaurav, BIT Mesra](./id-dashboard.svg?v=1)
+
+<!-- GitHub Statistics -->
 
 ## GitHub activity & statistics
 
-<!-- Dynamic cards use external public providers, independent of the local SVG artwork. -->
-<p align="center">
-  <a href="https://github.com/IshanGaurav"><img width="76%" src="https://github-readme-stats.vercel.app/api?username=IshanGaurav&amp;count_private=true&amp;show_icons=true&amp;theme=nightowl&amp;bg_color=0b0a17&amp;title_color=2bd9ff&amp;text_color=f4f5fa&amp;icon_color=ff4f8b&amp;border_color=292744&amp;rank_icon=github&amp;hide=prs,issues,contribs&amp;show=reviews,prs_merged,prs_merged_percentage" alt="GitHub statistics: commits, stars and other available activity" /></a>
-</p>
+<!-- GitHub Statistics Card -->
 
 <p align="center">
-  <a href="https://github.com/IshanGaurav"><img width="76%" src="https://streak-stats.demolab.com?user=IshanGaurav&amp;theme=nightowl&amp;background=0b0a17&amp;border=292744&amp;fire=ff4f8b&amp;ring=2bd9ff&amp;sideNums=f4f5fa&amp;sideLabels=f4f5fa&amp;dates=a9a8c0&amp;currStreakNum=f4f5fa&amp;currStreakLabel=2bd9ff" alt="GitHub contribution streak" /></a>
+  <a href="https://github.com/IshanGaurav">
+    <img width="76%" src="https://github-readme-stats.vercel.app/api?username=IshanGaurav&amp;count_private=true&amp;show_icons=true&amp;theme=nightowl&amp;bg_color=0b0a17&amp;title_color=2bd9ff&amp;text_color=f4f5fa&amp;icon_color=ff4f8b&amp;border_color=292744&amp;rank_icon=github&amp;hide=prs,issues,contribs&amp;show=reviews,prs_merged,prs_merged_percentage" alt="GitHub statistics: commits, stars and other available activity" />
+  </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/IshanGaurav"><img width="76%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshanGaurav&amp;layout=compact&amp;theme=nightowl&amp;bg_color=0b0a17&amp;title_color=2bd9ff&amp;text_color=f4f5fa&amp;border_color=292744" alt="Top repository languages" /></a>
-</p>
+<!-- Contribution Streak -->
 
 <p align="center">
-  <a href="https://github.com/IshanGaurav/BillBuddies"><img width="76%" src="https://github-readme-stats.vercel.app/api/pin/?username=IshanGaurav&amp;repo=BillBuddies&amp;theme=nightowl&amp;show_owner=true&amp;bg_color=0b0a17&amp;title_color=2bd9ff&amp;text_color=f4f5fa&amp;icon_color=ff4f8b&amp;border_color=292744" alt="BillBuddies repository card" /></a>
+  <a href="https://github.com/IshanGaurav">
+    <img width="76%" src="https://streak-stats.demolab.com?user=IshanGaurav&amp;theme=nightowl&amp;background=0b0a17&amp;border=292744&amp;fire=ff4f8b&amp;ring=2bd9ff&amp;sideNums=f4f5fa&amp;sideLabels=f4f5fa&amp;dates=a9a8c0&amp;currStreakNum=f4f5fa&amp;currStreakLabel=2bd9ff" alt="GitHub contribution streak" />
+  </a>
 </p>
+
+<!-- Top Programming Languages -->
+
+<p align="center">
+  <a href="https://github.com/IshanGaurav">
+    <img width="76%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshanGaurav&amp;layout=compact&amp;theme=nightowl&amp;bg_color=0b0a17&amp;title_color=2bd9ff&amp;text_color=f4f5fa&amp;border_color=292744" alt="Top repository languages" />
+  </a>
+</p>
+
+<!-- Featured Repository Card -->
+
+<p align="center">
+  <a href="https://github.com/IshanGaurav/BillBuddies">
+    <img width="76%" src="https://github-readme-stats.vercel.app/api/pin/?username=IshanGaurav&amp;repo=BillBuddies&amp;theme=nightowl&amp;show_owner=true&amp;bg_color=0b0a17&amp;title_color=2bd9ff&amp;text_color=f4f5fa&amp;icon_color=ff4f8b&amp;border_color=292744" alt="BillBuddies repository card" />
+  </a>
+</p>
+
+<!-- Contribution Activity Graph -->
 
 ### Contribution graph
 
@@ -82,6 +111,16 @@ ECE undergraduate at BIT Mesra, interested in building scalable software and pra
 
 <sub>Statistics and graphs are generated by external services and may be cached or temporarily unavailable. Language percentages reflect repository code, not proficiency.</sub>
 
-![Connect with me](./assets/connect.svg?v=1)
+<!-- Animated Connect Section -->
 
-[GitHub](https://github.com/IshanGaurav) · [LinkedIn](https://www.linkedin.com/in/ishan-gaurav-a108661a7/) · [Email](mailto:ishangaurav278@gmail.com) · [Instagram](https://www.instagram.com/ishangaurav07/)
+![Connect with me](./connect.svg?v=1)
+
+<p align="center">
+  <a href="https://github.com/IshanGaurav">GitHub</a>
+  &nbsp; • &nbsp;
+  <a href="https://www.linkedin.com/in/ishan-gaurav-a108661a7/">LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="mailto:ishangaurav278@gmail.com">Email</a>
+  &nbsp; • &nbsp;
+  <a href="https://www.instagram.com/ishangaurav07/">Instagram</a>
+</p>
