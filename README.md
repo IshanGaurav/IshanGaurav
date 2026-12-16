@@ -103,9 +103,11 @@ ECE undergraduate at BIT Mesra, interested in building scalable software and pra
 
 <!-- Contribution Activity Graph -->
 
+
 ### Contribution graph
 
-[![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=IshanGaurav&bg_color=0b0a17&color=f4f5fa&line=2bd9ff&point=ff4f8b&area=true&area_color=2bd9ff&hide_border=false&border_color=292744)](https://github.com/IshanGaurav)
+[![GitHub contribution activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=IshanGaurav&bg_color=0b0a17&color=f4f5fa&line=2bd9ff&point=ff4f8b&area=true&area_color=2bd9ff&hide_border=false&border_color=292744)](https://github.com/IshanGaurav)
+
 
 [View my live contribution calendar and repository activity on GitHub](https://github.com/IshanGaurav)
 
